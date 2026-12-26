@@ -95,7 +95,7 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Author
 
-**Sampriti **
+**Sampriti Samanta**
 
 Aspiring Data Analyst
 
